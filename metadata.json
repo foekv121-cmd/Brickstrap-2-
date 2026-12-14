@@ -1,0 +1,6 @@
+{
+  "name": "BrickStrap",
+  "description": "Client-side Roblox mod manager, FastFlags editor, and real-time 3D shader studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
